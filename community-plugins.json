@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": "doom",
+    "name": "Doom",
+    "author": "eliblaster",
+    "description": "Plays Doom from a WAD you supply, as an annotation, a Markdown embed, a Ledger cell or an entry.",
+    "repo": "eliblaster/doom-paperbyte"
+  }
+]
